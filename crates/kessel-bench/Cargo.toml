@@ -1,0 +1,16 @@
+[package]
+name = "kessel-bench"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+repository.workspace = true
+description = "Benchmark harness integration points and utilities."
+
+[lib]
+path = "src/lib.rs"
+
+[dependencies]
+kessel-runtime = { path = "../kessel-runtime" }
+kessel-metrics = { path = "../kessel-metrics" }

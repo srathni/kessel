@@ -1,0 +1,12 @@
+[package]
+name = "kessel-utils"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+repository.workspace = true
+description = "Shared utilities used across Kessel workspace crates."
+
+[lib]
+path = "src/lib.rs"

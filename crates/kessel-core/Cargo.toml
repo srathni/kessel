@@ -1,0 +1,12 @@
+[package]
+name = "kessel-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+repository.workspace = true
+description = "Core runtime primitives and foundational traits."
+
+[lib]
+path = "src/lib.rs"

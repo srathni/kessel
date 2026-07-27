@@ -1,0 +1,20 @@
+[package]
+name = "kessel-runtime"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+repository.workspace = true
+description = "Runtime orchestration and execution model integration."
+
+[lib]
+path = "src/lib.rs"
+
+[dependencies]
+kessel-core = { path = "../kessel-core" }
+kessel-net = { path = "../kessel-net" }
+kessel-policy = { path = "../kessel-policy" }
+kessel-ring = { path = "../kessel-ring" }
+kessel-metrics = { path = "../kessel-metrics" }
+kessel-utils = { path = "../kessel-utils" }

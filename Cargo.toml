@@ -1,0 +1,20 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/kessel-core",
+    "crates/kessel-net",
+    "crates/kessel-ring",
+    "crates/kessel-policy",
+    "crates/kessel-runtime",
+    "crates/kessel-metrics",
+    "crates/kessel-bench",
+    "crates/kessel-utils",
+]
+
+[workspace.package]
+edition = "2021"
+license = "MIT OR Apache-2.0"
+version = "0.1.0"
+rust-version = "1.78"
+authors = ["Kessel Contributors"]
+repository = "https://github.com/srathni/kessel"

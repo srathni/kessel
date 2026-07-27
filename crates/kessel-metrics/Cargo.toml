@@ -1,0 +1,15 @@
+[package]
+name = "kessel-metrics"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+repository.workspace = true
+description = "Metrics, telemetry hooks, and observability interfaces."
+
+[lib]
+path = "src/lib.rs"
+
+[dependencies]
+kessel-core = { path = "../kessel-core" }

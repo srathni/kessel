@@ -1,0 +1,15 @@
+[package]
+name = "kessel-ring"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+repository.workspace = true
+description = "Research crate for ring-oriented queueing primitives."
+
+[lib]
+path = "src/lib.rs"
+
+[dependencies]
+kessel-core = { path = "../kessel-core" }
